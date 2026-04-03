@@ -12,6 +12,7 @@ export const CHANNELS = {
   voice: "voice",
   wecom: "wecom",
   xiaoyi: "xiaoyi",
+  websocket: "websocket",
 };
 
 export const CHANNEL_COLORS: Record<string, string> = {
@@ -28,4 +29,5 @@ export const CHANNEL_COLORS: Record<string, string> = {
   voice: "geekblue",
   wecom: "olive",
   xiaoyi: "cyan",
+  websocket: "geekblue",
 };

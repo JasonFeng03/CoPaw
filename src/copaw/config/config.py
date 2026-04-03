@@ -193,6 +193,11 @@ class WeixinConfig(BaseChannelConfig):
     media_dir: Optional[str] = None
 
 
+class WebSocketChannelConfig(BaseChannelConfig):
+    """WebSocket channel config."""
+    pass
+
+
 class ChannelConfig(BaseModel):
     """Built-in channel configs; extra keys allowed for plugin channels."""
 
@@ -212,6 +217,7 @@ class ChannelConfig(BaseModel):
     wecom: WecomConfig = WecomConfig()
     xiaoyi: XiaoYiConfig = XiaoYiConfig()
     weixin: WeixinConfig = WeixinConfig()
+    websocket: WebSocketChannelConfig = WebSocketChannelConfig()
 
 
 class LastApiConfig(BaseModel):
@@ -1104,6 +1110,7 @@ ChannelConfigUnion = Union[
     WecomConfig,
     XiaoYiConfig,
     WeixinConfig,
+    WebSocketChannelConfig,
 ]
 
 

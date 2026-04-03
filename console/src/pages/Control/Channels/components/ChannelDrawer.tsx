@@ -891,6 +891,20 @@ export function ChannelDrawer({
           </>
         );
 
+      case "websocket":
+        return (
+          <>
+            <ConfigProvider prefixCls="ant">
+              <Alert
+                type="info"
+                showIcon
+                message={t("channels.websocketSetupGuide", "WebSocket endpoint is available at /api/channels/websocket/ws/{session_id}")}
+                style={{ marginBottom: 16 }}
+              />
+            </ConfigProvider>
+          </>
+        );
+
       default:
         return null;
     }
